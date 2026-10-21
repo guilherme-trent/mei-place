@@ -29,6 +29,18 @@ Em três passos: quem é o cliente (ou busca no cadastro), o que foi feito ou ve
   <tr><td align="center">1. Cliente</td><td align="center">2. Itens</td><td align="center">3. Fechamento</td></tr>
 </table>
 
+### Documentos gerados pelo app
+Ao fechar uma operação, o app gera o **contrato** (serviços e produtos, com valor, pagamento e garantia) e o **recibo** em PDF, prontos para compartilhar com o cliente, inclusive pelo WhatsApp. A tela de faturamento exporta o **relatório do período**.
+
+<table>
+  <tr>
+    <td valign="top"><img src="telas/11-documento-contrato.webp" alt="Contrato de prestação de serviços gerado pelo app" width="300"></td>
+    <td valign="top"><img src="telas/10-documento-recibo.webp" alt="Recibo gerado pelo app" width="300"><br><br>
+      <img src="telas/12-documento-relatorio.webp" alt="Relatório de faturamento do período" width="300"></td>
+  </tr>
+  <tr><td align="center">Contrato</td><td align="center">Recibo e relatório do período</td></tr>
+</table>
+
 ### O negócio num só lugar
 O painel com as operações pendentes, o faturamento com o mapa de operações dos últimos dias, os clientes com quanto cada um já comprou e o estoque de produtos e serviços.
 
